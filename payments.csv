@@ -1,0 +1,11 @@
+payment_id,order_id,user_id,payment_method,amount,currency,status,transaction_id,payment_gateway,metadata,created_at,updated_at
+pay_001,order_001,user_1,STRIPE,4814.00,INR,completed,txn_abc123456,stripe,{"card_last4":"4242","card_brand":"visa"},2025-08-22T09:15:50.723Z,2025-08-22T09:15:50.723Z
+pay_002,order_002,user_2,COD,7221.00,INR,pending,,cod,{"expected_delivery":"2025-08-25"},2025-08-22T09:15:52.535Z,2025-08-22T09:15:52.535Z
+pay_003,order_003,user_1,STRIPE,2407.00,INR,completed,txn_def789012,stripe,{"card_last4":"5555","card_brand":"mastercard"},2025-08-21T15:00:00.000Z,2025-08-21T15:00:00.000Z
+pay_004,order_004,user_4,COD,2407.00,INR,completed,,cod,{"delivered_date":"2025-08-23"},2025-08-20T17:15:00.000Z,2025-08-20T17:15:00.000Z
+pay_005,order_005,user_5,STRIPE,4814.00,INR,completed,txn_ghi345678,stripe,{"card_last4":"1234","card_brand":"amex"},2025-08-19T12:00:00.000Z,2025-08-19T12:00:00.000Z
+pay_006,order_006,user_6,COD,2407.00,INR,completed,,cod,{"delivered_date":"2025-08-21"},2025-08-18T13:45:00.000Z,2025-08-18T13:45:00.000Z
+pay_007,order_007,user_7,STRIPE,4814.00,INR,completed,txn_jkl901234,stripe,{"card_last4":"6789","card_brand":"discover"},2025-08-17T11:15:00.000Z,2025-08-17T11:15:00.000Z
+pay_008,order_008,user_1,COD,4814.00,INR,completed,,cod,{"delivered_date":"2025-08-19"},2025-08-16T16:00:00.000Z,2025-08-16T16:00:00.000Z
+pay_009,order_009,user_9,STRIPE,2407.00,INR,completed,txn_mno567890,stripe,{"card_last4":"9876","card_brand":"visa"},2025-08-15T13:30:00.000Z,2025-08-15T13:30:00.000Z
+pay_010,order_010,user_10,COD,4814.00,INR,completed,,cod,{"delivered_date":"2025-08-17"},2025-08-14T10:00:00.000Z,2025-08-14T10:00:00.000Z

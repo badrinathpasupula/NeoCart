@@ -1,0 +1,11 @@
+user_id,name,email,phone,password,role,is_active,created_at,updated_at
+user_1,Amit Kumar,amit@gmail.com,+91-9876543210,password123,User,true,2025-01-01T10:00:00.000Z,2025-01-15T14:30:00.000Z
+user_2,Priya Sharma,priya@gmail.com,+91-9876543211,password123,User,true,2025-01-02T11:00:00.000Z,2025-01-16T15:30:00.000Z
+user_3,Rahul Singh,rahul@gmail.com,+91-9876543212,password123,Admin,true,2025-01-03T12:00:00.000Z,2025-01-17T16:30:00.000Z
+user_4,Sneha Patel,sneha@gmail.com,+91-9876543213,password123,User,true,2025-01-04T13:00:00.000Z,2025-01-18T17:30:00.000Z
+user_5,Kiran Reddy,kiran@gmail.com,+91-9876543214,password123,Seller,true,2025-01-05T14:00:00.000Z,2025-01-19T18:30:00.000Z
+user_6,Vikram Joshi,vikram@gmail.com,+91-9876543215,password123,User,true,2025-01-06T15:00:00.000Z,2025-01-20T19:30:00.000Z
+user_7,Anjali Gupta,anjali@gmail.com,+91-9876543216,password123,User,true,2025-01-07T16:00:00.000Z,2025-01-21T20:30:00.000Z
+user_8,Rajesh Kumar,rajesh@gmail.com,+91-9876543217,password123,Seller,true,2025-01-08T17:00:00.000Z,2025-01-22T21:30:00.000Z
+user_9,Pooja Verma,pooja@gmail.com,+91-9876543218,password123,User,true,2025-01-09T18:00:00.000Z,2025-01-23T22:30:00.000Z
+user_10,Arun Sharma,arun@gmail.com,+91-9876543219,password123,User,true,2025-01-10T19:00:00.000Z,2025-01-24T23:30:00.000Z

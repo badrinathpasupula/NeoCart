@@ -1,0 +1,11 @@
+category_id,name,description,parent_category,is_active,created_at,updated_at
+cat_001,Electronics,Electronic devices and accessories,,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_002,Headphones,Audio devices for listening to music and calls,cat_001,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_003,Earbuds,Wireless earbuds and in-ear headphones,cat_002,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_004,Speakers,Audio speakers for home and portable use,cat_001,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_005,Watch,Wearable smart watches and accessories,,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_006,Mouse,Computer mice and pointing devices,cat_001,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_007,Keyboard,Computer keyboards and input devices,cat_001,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_008,Decoration,Home decoration and decor items,,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_009,Accessories,General accessories and miscellaneous items,,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
+cat_010,Furniture,Home and office furniture,,true,2025-01-01T00:00:00.000Z,2025-01-01T00:00:00.000Z
